@@ -82,6 +82,30 @@ and let it hold the line while the minerals fly out.
   (virtual joystick, big action buttons), and fully playable on desktop in
   the web browser with keyboard and mouse.
 
+## This is a strategy game, not just shooting
+
+TetherGem rewards thinking before you act. Every planet, delivery and fight
+is a decision:
+
+- **Scan first.** Send a drone to scan a planet before you land: surface
+  crystals, minerals inside, gas, and how many deep spiders are waiting.
+  Lure the bugs out, clear them, strip the surface crystals — then set up.
+- **Build a defensive perimeter.** Plant a Defensive Turret, then your
+  Mineral Mining Rig or Gas Mining Rig, and keep it defended. If something
+  attacks, stop the rig and fight. Watch the planet's health while you
+  drill: crack it too far and the planet explodes — with your rig on it.
+- **Mind your tether.** A longer hose lets you mine farther from your ship,
+  but fly too far and pirates, other players or a saucer can rob your ship
+  while you are away. Leave a turret or a drone guarding it.
+- **Prepare for the job.** Before a delivery, check your ammo. Hauling
+  dangerous cargo like black crystals attracts pirates — buy a ship shield
+  and plenty of ammunition, and never fly out on an empty tank.
+- **Steal ships with an ambush.** Want a pirate's or an alien's ship? Park
+  yours on a planet, climb out, hide on the far side, lure them in close —
+  then jump out, take them down and steal their ship.
+
+Plan your moves, or lose your rig, your cargo and your ship.
+
 ## Screenshots
 
 Desktop, in the web browser:
@@ -145,5 +169,5 @@ Privacy policy: https://github.com/icelanderus/DOIT-Android-App/blob/main/TETHER
 ## Keywords
 
 space mining game, asteroid mining, mining rig, gas mining rig, defensive turret, drill rig, astronaut tether, gem mining, space
-adventure game, android game, desktop game, browser game, web game, 2d space game, pirate defense, ship upgrade,
+adventure game, strategy game, android game, desktop game, browser game, web game, 2d space game, pirate defense, ship upgrade,
 daily challenge, indie game, casual arcade, mining simulator, space trader
