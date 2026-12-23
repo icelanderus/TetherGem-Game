@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/tethergem-hero.png" alt="TetherGem gameplay — astronaut on a tether mining gems from an asteroid next to his ship" width="900">
+  <img src="assets/tethergem-feature.jpg" alt="TetherGem — Mine, Sell, Upgrade, Defend — an epic space mining adventure" width="900">
 </p>
 
 <p align="center">
