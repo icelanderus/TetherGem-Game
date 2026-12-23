@@ -41,8 +41,28 @@ floating on a physical tether that drapes, wraps and pulls you back.
 Sell your haul at a station, upgrade your ship, weapons, tools and astronaut
 perks, and grow from a rookie miner into a legend of the belt.
 
+The real money is inside the planets. Land on an asteroid, plant a
+**Mineral Mining Rig** and drill out the minerals hidden deep inside —
+gold, iron, rubies, emeralds and sapphires. Find a gas crater and set up a
+**Gas Mining Rig** to extract valuable gas. Drilling wakes the deep spiders
+that live inside the rock, so plant a **Defensive Turret** next to your rig
+and let it hold the line while the minerals fly out.
+
 ## Features
 
+- **Mineral Mining Rigs** — buy a rig at a station, plant it on a planet or
+  asteroid, beam-build it and drill minerals out from deep inside the rock:
+  gold, iron, rubies, emeralds, sapphires. Bigger planets hold more — and
+  every strike cracks the planet a little more.
+- **Gas Mining Rigs** — find a gas crater, set up a Gas Extraction Rig on
+  the vent and harvest valuable gas droplets while it runs.
+- **Defensive Turrets** — drilling and gas extraction wake deep spiders
+  that attack your rig and your anchored ship. Plant a defensive turret on
+  the surface and it shoots bugs, pirates and saucers while you mine.
+- **Scan before you land** — send a drone to scan a planet: surface
+  crystals, drill minerals, gas and how dangerous it is inside.
+- **Ad-free** — no ads in the game. The only ad is optional: watch one if
+  you want free coins, otherwise you will never see an ad.
 - **Mine gems on a tether** — exit your ship as an astronaut, drift on a real
   simulated tether, and laser-mine crystals straight off the asteroid.
 - **Fly, shoot, tow and rescue** — Newtonian ship flight with inertia,
@@ -124,6 +144,6 @@ Privacy policy: https://github.com/icelanderus/DOIT-Android-App/blob/main/TETHER
 
 ## Keywords
 
-space mining game, asteroid mining, astronaut tether, gem mining, space
+space mining game, asteroid mining, mining rig, gas mining rig, defensive turret, drill rig, astronaut tether, gem mining, space
 adventure game, android game, desktop game, browser game, web game, 2d space game, pirate defense, ship upgrade,
 daily challenge, indie game, casual arcade, mining simulator, space trader
