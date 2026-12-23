@@ -64,6 +64,27 @@ perks, and grow from a rookie miner into a legend of the belt.
 
 ## Screenshots
 
+Desktop, in the web browser:
+
+<p>
+<img src="assets/desktop-menu.png" width="900" alt="TetherGem main menu on desktop in the web browser">
+</p>
+<p>
+<img src="assets/desktop-flying.png" width="440" alt="TetherGem desktop gameplay — flying your ship through the asteroid belt">
+<img src="assets/desktop-firing.png" width="440" alt="TetherGem desktop gameplay — firing your ship weapons">
+</p>
+<p>
+<img src="assets/desktop-mining.png" width="900" alt="TetherGem desktop gameplay — astronaut outside the ship with the mining beam">
+</p>
+
+<p align="center">
+  <img src="assets/tethergem-gameplay.gif" width="720" alt="TetherGem gameplay video — flying and firing in the desktop web version">
+  <br>
+  <a href="assets/tethergem-gameplay.mp4">▶ Watch the gameplay video (MP4)</a>
+</p>
+
+Android:
+
 Real captures from the game:
 
 <p>
