@@ -74,11 +74,12 @@ Desktop, in the web browser:
 <img src="assets/desktop-firing.png" width="440" alt="TetherGem desktop gameplay — firing your ship weapons">
 </p>
 <p>
-<img src="assets/desktop-mining.png" width="900" alt="TetherGem desktop gameplay — astronaut outside the ship with the mining beam">
+<img src="assets/desktop-mining.png" width="440" alt="TetherGem desktop gameplay — astronaut outside the ship with the mining beam">
+<img src="assets/desktop-battle.png" width="440" alt="TetherGem desktop gameplay — pirate battle during a meteor shower">
 </p>
 
 <p align="center">
-  <img src="assets/tethergem-gameplay.gif" width="720" alt="TetherGem gameplay video — flying and firing in the desktop web version">
+  <img src="assets/tethergem-gameplay.gif" width="720" alt="TetherGem gameplay video — pirate battle during a meteor shower in the desktop web version">
   <br>
   <a href="assets/tethergem-gameplay.mp4">▶ Watch the gameplay video (MP4)</a>
 </p>
