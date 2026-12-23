@@ -1,0 +1,107 @@
+<p align="center">
+  <img src="assets/tethergem-icon.png" alt="TetherGem — space mining adventure game for Android and desktop — app icon" width="160">
+</p>
+
+<h1 align="center">TetherGem — Space Mining Adventure Game</h1>
+
+<p align="center">
+  <strong>Mine. Sell. Upgrade your ship. Defend your loot from pirates.</strong>
+  <br>
+  Fly your ship through deep space, anchor to drifting asteroids, and step out
+  on your tether to mine precious gems by hand.
+</p>
+
+<p align="center">
+  <img src="assets/tethergem-hero.png" alt="TetherGem gameplay — astronaut on a tether mining gems from an asteroid next to his ship" width="900">
+</p>
+
+<p align="center">
+  <strong>An adventure game for Android and desktop — plays great right in your desktop web browser</strong>
+  <br>
+  <a href="https://tethered-game.vercel.app/"><strong>▶ Play in your browser</strong></a>
+  <br>
+  <br>
+  <strong>Now in closed testing on Google Play</strong>
+  <br>
+  <a href="https://groups.google.com/g/spandolage-testers">1. Join the tester group</a> ·
+  <a href="https://play.google.com/apps/testing/com.spandolage.tethergem">2. Opt in to the test</a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.spandolage.tethergem">3. Install TetherGem</a>
+</p>
+
+---
+
+## What is TetherGem?
+
+**TetherGem** is a 2D space mining adventure game for Android and desktop. It runs beautifully in a desktop web browser — full keyboard and mouse controls (WASD to fly, mouse to aim, mine and fire) — and as a native-feeling Android app with a virtual joystick and touch buttons. You pilot your
+own ship through an asteroid belt, dock at trade stations, take missions,
+fight pirates, rescue stranded pilots — and when you find a rich asteroid,
+you anchor to it, climb out of your ship, and mine the gems yourself,
+floating on a physical tether that drapes, wraps and pulls you back.
+
+Sell your haul at a station, upgrade your ship, weapons, tools and astronaut
+perks, and grow from a rookie miner into a legend of the belt.
+
+## Features
+
+- **Mine gems on a tether** — exit your ship as an astronaut, drift on a real
+  simulated tether, and laser-mine crystals straight off the asteroid.
+- **Fly, shoot, tow and rescue** — Newtonian ship flight with inertia,
+  braking, anchoring and docking; tow damaged ships and stranded pilots
+  back to safety.
+- **Missions and daily challenges** — delivery, transport, rescue, gas
+  gathering, pirate hunting and a new Daily Challenge every day.
+- **Trade stations and a coin shop** — sell gems, buy ships and skins,
+  weapons, mining tools, bolt effects, perks and co-pilots.
+- **Pirates, alien saucers and meteor showers** — defend your loot while
+  you mine; a burning, towed ship still needs protecting.
+- **Visible ship damage** — smoke, fire and damage decals show exactly how
+  hurt your ship is; repair it yourself, outside, on the tether.
+- **Cloud save with a simple code** — your progress follows you between
+  devices, no account or sign-up needed.
+- **Android and desktop** — portrait-first and one-thumb friendly on phones
+  (virtual joystick, big action buttons), and fully playable on desktop in
+  the web browser with keyboard and mouse.
+
+## Screenshots
+
+Real captures from the game:
+
+<p>
+<img src="assets/screenshot-01.png" width="330" alt="TetherGem mission gameplay — saucer mission near a gem asteroid">
+<img src="assets/screenshot-02.png" width="330" alt="TetherGem ship transport mission — towing and repairing a ship">
+</p>
+<p>
+<img src="assets/screenshot-03.png" width="330" alt="TetherGem trade station — docking to sell gems and upgrade">
+<img src="assets/screenshot-04.png" width="330" alt="TetherGem astronaut mining gems on a tether from an asteroid">
+</p>
+<p>
+<img src="assets/screenshot-05.png" width="330" alt="TetherGem daily challenge — repairing the ship outside on the tether">
+</p>
+
+## Play TetherGem
+
+**On desktop:** play right in your web browser — https://tethered-game.vercel.app/
+
+**On Android:** TetherGem is currently in **closed testing on Google Play**. To play it:
+
+1. Join the tester group: https://groups.google.com/g/spandolage-testers
+2. Opt in to the test: https://play.google.com/apps/testing/com.spandolage.tethergem
+3. Install the game: https://play.google.com/store/apps/details?id=com.spandolage.tethergem
+
+## About this repository
+
+This is the public showcase page for TetherGem: description, screenshots,
+icon and store links, so the game is easy to find. It contains no source
+code — the game itself is developed in a private repository.
+
+More projects by the same author: https://ilyatsuprun.vercel.app
+
+## Privacy
+
+Privacy policy: https://github.com/icelanderus/DOIT-Android-App/blob/main/TETHERGEM_PRIVACY_POLICY.html
+
+## Keywords
+
+space mining game, asteroid mining, astronaut tether, gem mining, space
+adventure game, android game, desktop game, browser game, web game, 2d space game, pirate defense, ship upgrade,
+daily challenge, indie game, casual arcade, mining simulator, space trader
